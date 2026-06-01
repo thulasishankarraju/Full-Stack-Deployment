@@ -1,0 +1,184 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+:root{
+    --primary:#7c3aed;
+    --secondary:#06b6d4;
+    --dark:#0f172a;
+    --card-bg:rgba(255,255,255,0.1);
+    --text:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #7c3aed
+    );
+
+    min-height:100vh;
+    color:var(--text);
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(255,255,255,.08);
+
+    border-bottom:
+    1px solid rgba(255,255,255,.2);
+
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#06b6d4;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:4rem;
+
+    background:
+    linear-gradient(
+    90deg,
+    #06b6d4,
+    #a855f7
+    );
+
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:1.2rem;
+}
+
+/* Cards */
+
+.card{
+    background:var(--card-bg);
+
+    backdrop-filter:blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.15);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    transition:.4s;
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,.2);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 15px 35px rgba(124,58,237,.4);
+}
+
+/* Grid */
+
+.grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    padding:40px;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-block;
+
+    padding:12px 25px;
+
+    background:
+    linear-gradient(
+    90deg,
+    #06b6d4,
+    #7c3aed
+    );
+
+    border:none;
+    border-radius:30px;
+
+    color:white;
+    text-decoration:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.grid{
+    padding:20px;
+}
+
+}
